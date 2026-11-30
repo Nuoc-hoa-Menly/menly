@@ -1,0 +1,24 @@
+LYMPUS – BỘ LOGO DẤU ẤN (A, B, C, D)
+
+Màu thương hiệu
+  Navy   #0F1B2D
+  Vàng   #C9A24A
+  Ngà    #F6F2EA
+Font chữ: Cinzel (Google Fonts, miễn phí dùng thương mại – giấy phép SIL OFL)
+
+Thư mục svg/  – file vector, phóng to bao nhiêu cũng nét. GỬI FILE NÀY CHO XƯỞNG IN.
+  Chữ "LYMPUS" đã được chuyển thành hình (outline), mở máy nào cũng đúng font.
+  A_dinh-sang.svg            Logo A – Đỉnh sáng, dùng trên nền sáng
+  A_dinh-sang_nen-toi.svg    Logo A – bản cho nền tối
+  B_chu-Y-an.svg             Logo B – Chữ Y ẩn, nền sáng
+  B_chu-Y-an_nen-toi.svg     Logo B – bản cho nền tối
+  C_chai-dinh-nui.svg        C – Chai dáng đỉnh núi (bản vẽ ý tưởng)
+  D_hoa-tiet_o-lap.svg       D – 1 ô họa tiết dãy núi (80x48), lặp lại để phủ kín
+  D_hoa-tiet_mau-hop.svg     D – mẫu mặt hộp phủ họa tiết
+
+Thư mục png/  – ảnh dùng ngay (mạng xã hội, web, gửi xem thử), độ phân giải gấp đôi.
+  *_nen-sang.png    trên nền ngà
+  *_nen-toi.png     trên nền navy
+  *_trong-suot.png  nền trong suốt, đặt lên ảnh bất kỳ
+
+Lưu ý: chai dáng đỉnh núi (C) là bản vẽ ý tưởng; muốn sản xuất cần xưởng thủy tinh làm khuôn riêng.
